@@ -152,20 +152,6 @@ tucks itself away again only once your cursor arrives.
   than notarised. That is fine locally, where nothing is quarantined, but Gatekeeper would
   object if you sent the app to someone else.
 
-## Tech stack
-
-Swift 5 and AppKit, with no third-party packages.
-
-- `AVPlayer` inside an `AVPlayerView`, for the native transport controls and hardware decode
-  through VideoToolbox
-- Carbon `RegisterEventHotKey` for the global shortcuts, which needs no permission prompt
-- A non-activating `NSPanel`, so a click on the player never steals focus from your work
-- `NSEvent.modifierFlags`, polled on the same timer as the cursor, for the Option hold. A
-  global event monitor would want the Input Monitoring permission for the same answer
-- The window is moved by hand rather than by `performDrag(with:)`, whose drag loop offers to
-  tile a window that reaches a screen edge
-- `UserDefaults` for the remembered corner, mode, size and collapse
-
 ## License
 
 MIT. See [`LICENSE`](LICENSE). Use it, change it, ship it; just keep the copyright notice.
