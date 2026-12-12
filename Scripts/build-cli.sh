@@ -1,10 +1,10 @@
 #!/bin/bash
 #
-# Builds SmartPiP.app using only the Command Line Tools.
+# Builds Sumi.app using only the Command Line Tools.
 #
 # Xcode is the primary way to build this project; this script exists so the app
 # can still be compiled, verified and run on a machine that only has the
-# Command Line Tools installed. It produces build/SmartPiP.app.
+# Command Line Tools installed. It produces build/Sumi.app.
 #
 #   Scripts/build-cli.sh            # debug build
 #   Scripts/build-cli.sh release    # optimised build
@@ -13,7 +13,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 BUILD_DIR="$ROOT/build"
-APP="$BUILD_DIR/SmartPiP.app"
+APP="$BUILD_DIR/Sumi.app"
 CONFIGURATION="${1:-debug}"
 
 case "$CONFIGURATION" in
@@ -33,10 +33,10 @@ mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 SOURCES=()
 while IFS= read -r file; do
   SOURCES+=("$file")
-done < <(find "$ROOT/SmartPiP" -name '*.swift' | sort)
+done < <(find "$ROOT/Sumi" -name '*.swift' | sort)
 
 swiftc \
-  -o "$APP/Contents/MacOS/SmartPiP" \
+  -o "$APP/Contents/MacOS/Sumi" \
   -swift-version 5 \
   -target "$TARGET" \
   -sdk "$SDK" \
@@ -44,12 +44,12 @@ swiftc \
   "${SOURCES[@]}"
 
 echo "==> Assembling bundle"
-cp "$ROOT/SmartPiP/Info.plist" "$APP/Contents/Info.plist"
+cp "$ROOT/Sumi/Info.plist" "$APP/Contents/Info.plist"
 printf 'APPL????' > "$APP/Contents/PkgInfo"
 
 echo "==> Signing (ad hoc, hardened runtime, sandboxed)"
 # Both protections are applied here rather than only by Xcode, so the script and
-# SmartPiP.xcodeproj produce the same app. The project sets ENABLE_HARDENED_RUNTIME and
+# Sumi.xcodeproj produce the same app. The project sets ENABLE_HARDENED_RUNTIME and
 # ENABLE_APP_SANDBOX to match, and this is the build path that is actually used.
 #
 # The app's one untrusted input is a video file, handed to AVFoundation and parsed in
@@ -61,6 +61,6 @@ echo "==> Signing (ad hoc, hardened runtime, sandboxed)"
 # to anyone else. Notarising is the fix for that and needs a paid Developer ID, which this
 # build path deliberately does not use.
 codesign --force --sign - --options runtime \
-  --entitlements "$ROOT/SmartPiP/SmartPiP.entitlements" "$APP"
+  --entitlements "$ROOT/Sumi/Sumi.entitlements" "$APP"
 
 echo "==> Built $APP"

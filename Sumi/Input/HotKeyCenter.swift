@@ -3,7 +3,7 @@ import Carbon.HIToolbox
 
 /// A system-wide keyboard shortcut.
 struct HotKey {
-    /// Unique within SmartPiP; identifies the shortcut in the Carbon callback.
+    /// Unique within Sumi; identifies the shortcut in the Carbon callback.
     let identifier: UInt32
     /// Virtual key code, e.g. `kVK_ANSI_C`.
     let keyCode: UInt32
@@ -111,7 +111,7 @@ final class HotKeyCenter {
         installEventHandlerIfNeeded()
         unregister(hotKey)
 
-        let hotKeyID = EventHotKeyID(signature: smartPiPHotKeySignature, id: hotKey.identifier)
+        let hotKeyID = EventHotKeyID(signature: sumiHotKeySignature, id: hotKey.identifier)
         var reference: EventHotKeyRef?
         let status = RegisterEventHotKey(
             hotKey.keyCode,
@@ -163,7 +163,7 @@ final class HotKeyCenter {
 
         InstallEventHandler(
             GetEventDispatcherTarget(),
-            smartPiPHotKeyEventHandler,
+            sumiHotKeyEventHandler,
             1,
             &eventSpec,
             Unmanaged.passUnretained(self).toOpaque(),
@@ -172,11 +172,11 @@ final class HotKeyCenter {
     }
 }
 
-/// Four-character code identifying SmartPiP's hot keys ('SPiP').
-private let smartPiPHotKeySignature: OSType = 0x5350_6950
+/// Four-character code identifying Sumi's hot keys ('Sumi').
+private let sumiHotKeySignature: OSType = 0x5375_6D69
 
 /// Carbon calls this on the main thread from the app's event dispatcher.
-private func smartPiPHotKeyEventHandler(
+private func sumiHotKeyEventHandler(
     _ callRef: EventHandlerCallRef?,
     _ event: EventRef?,
     _ userData: UnsafeMutableRawPointer?
@@ -194,7 +194,7 @@ private func smartPiPHotKeyEventHandler(
         &hotKeyID
     )
 
-    guard status == noErr, hotKeyID.signature == smartPiPHotKeySignature else {
+    guard status == noErr, hotKeyID.signature == sumiHotKeySignature else {
         return OSStatus(eventNotHandledErr)
     }
 

@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<!--
-	  SmartPiP runs inside the App Sandbox.
+	  Sumi runs inside the App Sandbox.
 
 	  The only untrusted thing the app ever touches is a video file, which it hands
 	  straight to AVFoundation. Container parsing happens in process, and media parsers

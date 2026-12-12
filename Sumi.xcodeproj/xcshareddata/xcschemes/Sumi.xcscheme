@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "E10000000000000000000001"
-               BuildableName = "SmartPiP.app"
-               BlueprintName = "SmartPiP"
-               ReferencedContainer = "container:SmartPiP.xcodeproj">
+               BuildableName = "Sumi.app"
+               BlueprintName = "Sumi"
+               ReferencedContainer = "container:Sumi.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -45,9 +45,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "E10000000000000000000001"
-            BuildableName = "SmartPiP.app"
-            BlueprintName = "SmartPiP"
-            ReferencedContainer = "container:SmartPiP.xcodeproj">
+            BuildableName = "Sumi.app"
+            BlueprintName = "Sumi"
+            ReferencedContainer = "container:Sumi.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -62,9 +62,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "E10000000000000000000001"
-            BuildableName = "SmartPiP.app"
-            BlueprintName = "SmartPiP"
-            ReferencedContainer = "container:SmartPiP.xcodeproj">
+            BuildableName = "Sumi.app"
+            BlueprintName = "Sumi"
+            ReferencedContainer = "container:Sumi.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

@@ -9,7 +9,7 @@ import AppKit
 /// decides that, and this window does the moving and the sizing.
 ///
 /// An `NSPanel` rather than a plain window, and a non-activating one, so that clicking the
-/// player never brings SmartPiP to the front.
+/// player never brings Sumi to the front.
 ///
 /// That is what it takes to make the override key usable. macOS reserves ⌥ click on another
 /// application's window for "switch to it and hide the one I am in", so every press on the
@@ -133,7 +133,7 @@ final class PlayerWindow: NSPanel {
     init(contentRect: NSRect) {
         // `.borderless` is an empty option set, so the mask says only what this window is: a
         // panel with no chrome that never activates the app. `.nonactivatingPanel` is what
-        // keeps a click on the player from bringing SmartPiP forward, and with it the ⌥ click
+        // keeps a click on the player from bringing Sumi forward, and with it the ⌥ click
         // gesture that hides whatever you were in.
         //
         // Deliberately not `.resizable`. That is the switch that hands the edges to AppKit's
