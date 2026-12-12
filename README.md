@@ -1,7 +1,13 @@
-# Sumi
+<p align="center">
+  <img src="docs/media/icon.png" width="128" alt="Sumi app icon">
+</p>
 
-[![Release](https://img.shields.io/github/v/release/rvnztolentino/sumi?label=release)](https://github.com/rvnztolentino/sumi/releases/latest)
-[![License: MIT](https://img.shields.io/github/license/rvnztolentino/sumi?label=license)](LICENSE)
+<h1 align="center">Sumi</h1>
+
+<p align="center">
+  <a href="https://github.com/rvnztolentino/sumi/releases/latest"><img src="https://img.shields.io/github/v/release/rvnztolentino/sumi?label=release" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/rvnztolentino/sumi?label=license" alt="License: MIT"></a>
+</p>
 
 A small always-on-top video player for macOS that gets out of your way. It plays local MOV
 and MP4 files in a borderless window that sits in a screen corner, and it can dodge your
