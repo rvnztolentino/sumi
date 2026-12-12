@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/rvnztolentino/sumi/releases/latest"><img src="https://img.shields.io/github/v/release/rvnztolentino/sumi?label=release" alt="Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/rvnztolentino/sumi?label=license" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
 </p>
 
 A small always-on-top video player for macOS that gets out of your way. It plays local MOV
