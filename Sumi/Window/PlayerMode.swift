@@ -136,10 +136,10 @@ enum PlayerMode: String, CaseIterable {
 
     var statusDescription: String {
         switch self {
-        case .plain: "SmartPiP: normal player"
-        case .lock: "SmartPiP: locked, clicks pass through"
-        case .peek: "SmartPiP: peeking from the edge"
-        case .avoid: "SmartPiP: avoiding the cursor"
+        case .plain: "Sumi: normal player"
+        case .lock: "Sumi: locked, clicks pass through"
+        case .peek: "Sumi: peeking from the edge"
+        case .avoid: "Sumi: avoiding the cursor"
         }
     }
 }

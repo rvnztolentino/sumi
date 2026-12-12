@@ -19,7 +19,7 @@ enum OverrideKey {
 
     /// Whether the key is down right now, on its own.
     ///
-    /// Exactly Option, not merely Option among others: every one of SmartPiP's own
+    /// Exactly Option, not merely Option among others: every one of Sumi's own
     /// shortcuts contains it, so `contains(.option)` would flicker the override on each
     /// time you pressed one.
     ///

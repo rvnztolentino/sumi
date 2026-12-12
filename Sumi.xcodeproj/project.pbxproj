@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		B10000000000000000000001 /* SmartPiPApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* SmartPiPApp.swift */; };
+		B10000000000000000000001 /* SumiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* SumiApp.swift */; };
 		B10000000000000000000002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000002 /* AppDelegate.swift */; };
 		B10000000000000000000003 /* ScreenCorner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000003 /* ScreenCorner.swift */; };
 		B10000000000000000000004 /* PlayerMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000004 /* PlayerMode.swift */; };
@@ -36,7 +36,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		F10000000000000000000001 /* SmartPiPApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartPiPApp.swift; sourceTree = "<group>"; };
+		F10000000000000000000001 /* SumiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SumiApp.swift; sourceTree = "<group>"; };
 		F10000000000000000000002 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		F10000000000000000000003 /* ScreenCorner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCorner.swift; sourceTree = "<group>"; };
 		F10000000000000000000004 /* PlayerMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerMode.swift; sourceTree = "<group>"; };
@@ -56,7 +56,7 @@
 		F10000000000000000000012 /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
 		F10000000000000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		F10000000000000000000017 /* build-cli.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = build-cli.sh; sourceTree = "<group>"; };
-		F10000000000000000000018 /* SmartPiP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartPiP.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F10000000000000000000018 /* Sumi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sumi.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F10000000000000000000019 /* PlayerBehaviour.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerBehaviour.swift; sourceTree = "<group>"; };
 		F1000000000000000000001A /* CollapseResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollapseResolver.swift; sourceTree = "<group>"; };
 		F1000000000000000000001B /* CollapseControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollapseControls.swift; sourceTree = "<group>"; };
@@ -87,7 +87,7 @@
 			);
 			sourceTree = "<group>";
 		};
-		C10000000000000000000002 /* SmartPiP */ = {
+		C10000000000000000000002 /* Sumi */ = {
 			isa = PBXGroup;
 			children = (
 				F10000000000000000000001,
@@ -99,7 +99,7 @@
 				C10000000000000000000007,
 				F10000000000000000000014,
 			);
-			path = SmartPiP;
+			path = Sumi;
 			sourceTree = "<group>";
 		};
 		C10000000000000000000003 /* Window */ = {
@@ -180,9 +180,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		E10000000000000000000001 /* SmartPiP */ = {
+		E10000000000000000000001 /* Sumi */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = E10000000000000000000003 /* Build configuration list for PBXNativeTarget "SmartPiP" */;
+			buildConfigurationList = E10000000000000000000003 /* Build configuration list for PBXNativeTarget "Sumi" */;
 			buildPhases = (
 				D10000000000000000000001,
 				D10000000000000000000002,
@@ -192,9 +192,9 @@
 			);
 			dependencies = (
 			);
-			name = SmartPiP;
-			productName = SmartPiP;
-			productReference = F10000000000000000000018 /* SmartPiP.app */;
+			name = Sumi;
+			productName = Sumi;
+			productReference = F10000000000000000000018 /* Sumi.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -212,7 +212,7 @@
 					};
 				};
 			};
-			buildConfigurationList = E10000000000000000000002 /* Build configuration list for PBXProject "SmartPiP" */;
+			buildConfigurationList = E10000000000000000000002 /* Build configuration list for PBXProject "Sumi" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -245,7 +245,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B10000000000000000000001 /* SmartPiPApp.swift in Sources */,
+				B10000000000000000000001 /* SumiApp.swift in Sources */,
 				B10000000000000000000002 /* AppDelegate.swift in Sources */,
 				B10000000000000000000003 /* ScreenCorner.swift in Sources */,
 				B10000000000000000000004 /* PlayerMode.swift in Sources */,
@@ -333,7 +333,7 @@
 		E10000000000000000000006 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = SmartPiP/SmartPiP.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sumi/Sumi.entitlements;
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
 				COMBINE_HIDPI_IMAGES = YES;
@@ -342,13 +342,13 @@
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = SmartPiP/Info.plist;
+				INFOPLIST_FILE = Sumi/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.rvnztolentino.SmartPiP;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rvnztolentino.Sumi;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -358,7 +358,7 @@
 		E10000000000000000000007 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = SmartPiP/SmartPiP.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Sumi/Sumi.entitlements;
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
 				COMBINE_HIDPI_IMAGES = YES;
@@ -367,13 +367,13 @@
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = SmartPiP/Info.plist;
+				INFOPLIST_FILE = Sumi/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.rvnztolentino.SmartPiP;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rvnztolentino.Sumi;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -383,7 +383,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		E10000000000000000000002 /* Build configuration list for PBXProject "SmartPiP" */ = {
+		E10000000000000000000002 /* Build configuration list for PBXProject "Sumi" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				E10000000000000000000004 /* Debug */,
@@ -392,7 +392,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		E10000000000000000000003 /* Build configuration list for PBXNativeTarget "SmartPiP" */ = {
+		E10000000000000000000003 /* Build configuration list for PBXNativeTarget "Sumi" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				E10000000000000000000006 /* Debug */,

@@ -3,7 +3,7 @@ import AppKit
 /// The menu bar item.
 ///
 /// This is not a convenience. In lock mode the window is click-through, so it can no
-/// longer be clicked to bring SmartPiP forward — the menu bar item is then the only
+/// longer be clicked to bring Sumi forward — the menu bar item is then the only
 /// pointer-driven control left, and the way back for anyone who has not memorised the
 /// unlock shortcut.
 ///
@@ -64,7 +64,7 @@ final class StatusItemController {
             action: #selector(AppDelegate.resetSettings(_:)), target: target)
         menu.addItem(.separator())
 
-        add(to: menu, title: "Quit SmartPiP",
+        add(to: menu, title: "Quit Sumi",
             action: #selector(NSApplication.terminate(_:)), target: NSApp)
 
         return menu

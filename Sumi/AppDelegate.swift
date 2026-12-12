@@ -92,7 +92,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     // MARK: - Private
 
     private static var appName: String {
-        Bundle.main.object(forInfoDictionaryKey: "CFBundleName") as? String ?? "SmartPiP"
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleName") as? String ?? "Sumi"
     }
 
     private func registerHotKeys() {
@@ -110,7 +110,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         guard !registered else { return }
         NSLog(
-            "SmartPiP: could not register %@. Another app may already own that shortcut.",
+            "Sumi: could not register %@. Another app may already own that shortcut.",
             hotKey.displayName)
     }
 }

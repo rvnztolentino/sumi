@@ -1,7 +1,7 @@
-# SmartPiP
+# Sumi
 
-[![Release](https://img.shields.io/github/v/release/rvnztolentino/smartpip?label=release)](https://github.com/rvnztolentino/smartpip/releases/latest)
-[![License: MIT](https://img.shields.io/github/license/rvnztolentino/smartpip?label=license)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/rvnztolentino/sumi?label=release)](https://github.com/rvnztolentino/sumi/releases/latest)
+[![License: MIT](https://img.shields.io/github/license/rvnztolentino/sumi?label=license)](LICENSE)
 
 A small always-on-top video player for macOS that gets out of your way. It plays local MOV
 and MP4 files in a borderless window that sits in a screen corner, and it can dodge your
@@ -77,13 +77,13 @@ runs on. Use `lipo` or the Xcode project if you need one binary for both.
 ## Running
 
 ```bash
-git clone https://github.com/rvnztolentino/smartpip.git && cd smartpip
+git clone https://github.com/rvnztolentino/sumi.git && cd sumi
 ```
 
-With Xcode, open `SmartPiP.xcodeproj` and press ⌘R. With only the Command Line Tools:
+With Xcode, open `Sumi.xcodeproj` and press ⌘R. With only the Command Line Tools:
 
 ```bash
-Scripts/build-cli.sh && open build/SmartPiP.app
+Scripts/build-cli.sh && open build/Sumi.app
 ```
 
 Pass `release` for an optimised build. The script rebuilds from scratch every run, so rerun
@@ -91,13 +91,13 @@ it after any source change. Output goes to `build/`, which is gitignored. To wat
 output, run the binary directly instead of using `open`:
 
 ```bash
-build/SmartPiP.app/Contents/MacOS/SmartPiP
+build/Sumi.app/Contents/MacOS/Sumi
 ```
 
 Open a file with ⌘O or by dropping it on the player. Quit with ⌘Q.
 
-Clicking the player never brings SmartPiP to the front, so ⌘O, ⌘Q and the space bar only
-reach it while SmartPiP is already the active app. Click its Dock icon first, or use the
+Clicking the player never brings Sumi to the front, so ⌘O, ⌘Q and the space bar only
+reach it while Sumi is already the active app. Click its Dock icon first, or use the
 menu bar item, which works whatever is in front.
 
 ## Shortcuts and menus
@@ -118,8 +118,8 @@ peeking one is only a tab.
 ![The menu bar item](docs/media/menu.png)
 
 If a shortcut silently does nothing, another app has already claimed it. Console shows a
-line like `SmartPiP: could not register ⌃⌥⌘L`. Change the matching entry in
-[`HotKeyCenter.swift`](SmartPiP/Input/HotKeyCenter.swift).
+line like `Sumi: could not register ⌃⌥⌘L`. Change the matching entry in
+[`HotKeyCenter.swift`](Sumi/Input/HotKeyCenter.swift).
 
 ## Settings
 
@@ -131,7 +131,15 @@ Reset Settings, at the foot of both menus, puts everything back to bottom right,
 Player, 480x270, out from the edge. The same thing from the shell, with the app closed:
 
 ```bash
-defaults delete com.rvnztolentino.SmartPiP
+defaults delete com.rvnztolentino.Sumi
+```
+
+Sumi used to be called SmartPiP, and the new name came with a new bundle identifier, so
+settings from SmartPiP do not carry over on their own. To bring them across, open Sumi once,
+quit it, then run:
+
+```bash
+defaults export com.rvnztolentino.SmartPiP - | defaults import com.rvnztolentino.Sumi -
 ```
 
 Quit while locked and the player relaunches locked, click-through from the moment it

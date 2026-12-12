@@ -243,7 +243,7 @@ final class PlayerContentView: NSView {
 
     /// Watches the pointer so the resize band can announce itself.
     ///
-    /// `.activeAlways` because SmartPiP is almost never the frontmost app: a cursor that only
+    /// `.activeAlways` because Sumi is almost never the frontmost app: a cursor that only
     /// changed while the app was active would never change at all. This is also why the
     /// window's own `mouseMoved` is no use here, and why cursor rectangles are not either.
     override func updateTrackingAreas() {

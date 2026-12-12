@@ -73,7 +73,7 @@ class CollapseControl: NSView {
     }
 
     /// The window is always on top and almost never the frontmost app, so a click here is
-    /// usually the click that would otherwise be spent activating SmartPiP. Taking it means
+    /// usually the click that would otherwise be spent activating Sumi. Taking it means
     /// the control works on the first click rather than the second.
     override func acceptsFirstMouse(for event: NSEvent?) -> Bool { true }
 

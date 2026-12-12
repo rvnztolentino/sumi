@@ -17,7 +17,7 @@ private final class DraggableVideoView: AVPlayerView {
     override var mouseDownCanMoveWindow: Bool { true }
 
     /// The player floats above everything and is rarely the frontmost app, so without this
-    /// the first click would be spent activating SmartPiP.
+    /// the first click would be spent activating Sumi.
     override func acceptsFirstMouse(for event: NSEvent?) -> Bool { true }
 }
 
