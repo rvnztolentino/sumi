@@ -45,6 +45,8 @@ swiftc \
 
 echo "==> Assembling bundle"
 cp "$ROOT/Sumi/Info.plist" "$APP/Contents/Info.plist"
+# Made by Scripts/make-icon.swift; rerun that after changing the design.
+cp "$ROOT/Sumi/AppIcon.icns" "$APP/Contents/Resources/AppIcon.icns"
 printf 'APPL????' > "$APP/Contents/PkgInfo"
 
 echo "==> Signing (ad hoc, hardened runtime, sandboxed)"

@@ -159,6 +159,8 @@ tucks itself away again only once your cursor arrives.
 - Builds are sandboxed and run under the hardened runtime, but they are ad hoc signed rather
   than notarised. That is fine locally, where nothing is quarantined, but Gatekeeper would
   object if you sent the app to someone else.
+- The app icon is drawn in code by `Scripts/make-icon.swift`, so it needs no design app or
+  asset catalog. After changing it, run `swift Scripts/make-icon.swift Sumi/AppIcon.icns`.
 
 ## License
 

@@ -33,6 +33,7 @@
 		B1000000000000000000001E /* WindowDragger.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000001E /* WindowDragger.swift */; };
 		B1000000000000000000001F /* ResizeResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000001F /* ResizeResolver.swift */; };
 		B10000000000000000000020 /* WindowResizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000020 /* WindowResizer.swift */; };
+		B10000000000000000000021 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000021 /* AppIcon.icns */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -65,6 +66,8 @@
 		F1000000000000000000001E /* WindowDragger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowDragger.swift; sourceTree = "<group>"; };
 		F1000000000000000000001F /* ResizeResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResizeResolver.swift; sourceTree = "<group>"; };
 		F10000000000000000000020 /* WindowResizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowResizer.swift; sourceTree = "<group>"; };
+		F10000000000000000000021 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		F10000000000000000000022 /* make-icon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "make-icon.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,6 +101,7 @@
 				C10000000000000000000006,
 				C10000000000000000000007,
 				F10000000000000000000014,
+				F10000000000000000000021,
 			);
 			path = Sumi;
 			sourceTree = "<group>";
@@ -165,6 +169,7 @@
 			isa = PBXGroup;
 			children = (
 				F10000000000000000000017,
+				F10000000000000000000022,
 			);
 			path = Scripts;
 			sourceTree = "<group>";
@@ -235,6 +240,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B10000000000000000000021 /* AppIcon.icns in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -337,7 +343,7 @@
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -347,7 +353,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.rvnztolentino.Sumi;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -362,7 +368,7 @@
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -372,7 +378,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.rvnztolentino.Sumi;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
